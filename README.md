@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>Hi 👋, I'm Cao Xuân Dự</h1>
+  <p weight=2>Hi 👋, I'm Cao Xuân Dự<p>
   <h3>A student at University of Transport Ho Chi Minh City (UTH)</h3>
 </div>
 
@@ -17,5 +17,5 @@
 
 <h2>🛠️ Languages and Tools</h2>
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=java,cpp,php,html,css,js,docker,mysql,postgres" />
+  <img src="https://skillicons.dev/icons?i=java,cpp,php,html,css,docker" />
 </p>
