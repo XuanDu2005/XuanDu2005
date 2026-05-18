@@ -18,8 +18,12 @@
 
 ## 🌐 Connect with me
 <p align="left">
-  <a href="https://www.facebook.com/xuandu2005/"><img src="https://skillicons.dev/icons?i=facebook" /></a>
-  <a href="https://discord.gg/4wbsBAPQ"><img src="https://skillicons.dev/icons?i=discord" /></a>
+  <a href="https://www.facebook.com/xuandu2005/" target="_blank">
+    <img src="https://cdn.simpleicons.org/facebook/1877F2" height="40" />
+  </a>
+  <a href="https://discord.gg/4wbsBAPQ" target="_blank">
+    <img src="https://skillicons.dev/icons?i=discord" />
+  </a>
 </p>
 
 ---
