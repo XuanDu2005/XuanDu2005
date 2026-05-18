@@ -1,21 +1,30 @@
 <div align="center">
-  <p weight=2>Hi 👋, I'm Cao Xuân Dự<p>
-  <h3>A student at University of Transport Ho Chi Minh City (UTH)</h3>
+  <p style="font-size: 36px; font-weight: bold; margin: 10px 0;">
+    Hi 👋, I'm Cao Xuân Dự
+  </p>
+  <p style="font-size: 18px; color: gray; margin: 5px 0;">
+    A student at University of Transport Ho Chi Minh City (UTH)
+  </p>
 </div>
 
 <br/>
 
-<h2>🌐 Connect with me</h2>
-<p align="left">
+<p style="font-size: 18px; color: gray; margin: 5px 0;">🌐 Connect with me</p>
+
+<p align="center">
   <a href="https://www.facebook.com/xuandu2005/" target="_blank" rel="noopener noreferrer">
-    <img src="https://cdn.simpleicons.org/facebook/1877F2" height="40" />
+    <img src="https://cdn.simpleicons.org/facebook/1877F2" height="45" style="margin: 0 10px;" />
   </a>
   <a href="https://discord.gg/4wbsBAPQ" target="_blank" rel="noopener noreferrer">
-    <img src="https://skillicons.dev/icons?i=discord" />
+    <img src="https://skillicons.dev/icons?i=discord" height="45" style="margin: 0 10px;" />
   </a>
 </p>
 
-<h2>🛠️ Languages and Tools</h2>
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=java,cpp,php,html,css,docker" />
+<br/>
+
+<p style="font-size: 18px; color: gray; margin: 5px 0;">🛠️ Languages and Tools</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,cpp,php,html,css,docker,mysql,postgres" 
+       style="margin: 10px 0;" />
 </p>
