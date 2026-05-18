@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Cao Xuân Dự</h1>
-<h3 align="center">🚀 A student at University of Transport Ho Chi Minh City (UTH)</h3>
+<h3 align="center">A student at University of Transport Ho Chi Minh City (UTH)</h3>
 
 ---
 
@@ -18,8 +18,8 @@
 
 ## 🌐 Connect with me
 <p align="left">
-  <a href="#"><img src="https://skillicons.dev/icons?i=facebook" /></a>
-  <a href="#"><img src="https://skillicons.dev/icons?i=instagram" /></a>
+  <a href="https://www.facebook.com/xuandu2005/"><img src="https://skillicons.dev/icons?i=facebook" /></a>
+  <a href="https://discord.gg/4wbsBAPQ"><img src="https://skillicons.dev/icons?i=discord" /></a>
 </p>
 
 ---
