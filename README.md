@@ -9,7 +9,7 @@
 
 <br/>
 
-<p">🌐 Connect with me</p>
+<p>🌐 Connect with me</p>
 
 <p align="left">
   <a href="https://www.facebook.com/xuandu2005/" target="_blank" rel="noopener noreferrer">
