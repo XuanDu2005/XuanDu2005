@@ -1,16 +1,44 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Cao Xuân Dự</h1>
+<h3 align="center">🚀 A student at University of Transport Ho Chi Minh City (UTH)</h3>
 
-<!--
-**IT-JuanDoo/IT-JuanDoo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## 👨‍💻 About Me
+- 🎓 I'm currently studying at **UTH**
+- 💻 I love learning about **Backend Development & Web Development**
+- 🌱 Currently learning: **Java, PHP, Database**
+- ⚡ Fun fact: I enjoy building small projects to improve my skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 📫 Contact Me
+- 📧 Email: your-email@gmail.com
+
+---
+
+## 🌐 Connect with me
+<p align="left">
+  <a href="#"><img src="https://skillicons.dev/icons?i=facebook" /></a>
+  <a href="#"><img src="https://skillicons.dev/icons?i=instagram" /></a>
+</p>
+
+---
+
+## 🛠️ Languages and Tools
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,cpp,php,html,css,js,docker,mysql,postgres" />
+</p>
+
+---
+
+## 📊 GitHub Stats
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" />
+</p>
+
+---
+
+## 🔥 Top Languages
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight" />
+</p>
