@@ -15,9 +15,7 @@
   <a href="https://www.facebook.com/xuandu2005/" target="_blank" rel="noopener noreferrer">
     <img src="https://cdn.simpleicons.org/facebook/1877F2" height="45" style="margin: 0 10px;" />
   </a>
-  <a href="https://discord.gg/4wbsBAPQ" target="_blank" rel="noopener noreferrer">
-    <img src="https://skillicons.dev/icons?i=discord" height="45" style="margin: 0 10px;" />
-  </a>
+
 </p>
 
 <br/>
