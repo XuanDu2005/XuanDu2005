@@ -25,6 +25,6 @@
 <p>🛠️ Languages and Tools</p>
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=java,cpp,php,html,css,docker,mysql,postgres" 
+  <img src="https://skillicons.dev/icons?i=java,php,html,css,docker,postgres" 
        style="margin: 10px 0;" />
 </p>
